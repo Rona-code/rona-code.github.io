@@ -108,8 +108,8 @@ const i18n = {
         title6: "System Monitor",
         desc6: "Task manager for Windows and Linux.",
 
-        title6: "StuIDE-Ino",
-        desc6: "A lightweight C++ IDE for Arduino.",
+        title7: "StuIDE-Ino",
+        desc7: "A lightweight C++ IDE for Arduino.",
 
         // --- Projects: MacOS ---
         mac_title1: "Tux Whisperer",
