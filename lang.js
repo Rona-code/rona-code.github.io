@@ -34,6 +34,9 @@ const i18n = {
         title6: "System Monitor",
         desc6: "Gestionnaire de tâches pour Windows et Linux.",
 
+        title6: "StuIDE-Ino",
+        desc6: "Un IDE C++ léger pour Arduino.",
+
         // --- Projets : MacOS ---
         mac_title1: "Tux Whisperer",
         mac_desc1: "Un compagnon pour ton Mac.",
@@ -104,6 +107,9 @@ const i18n = {
         
         title6: "System Monitor",
         desc6: "Task manager for Windows and Linux.",
+
+        title6: "StuIDE-Ino",
+        desc6: "A lightweight C++ IDE for Arduino.",
 
         // --- Projects: MacOS ---
         mac_title1: "Tux Whisperer",
